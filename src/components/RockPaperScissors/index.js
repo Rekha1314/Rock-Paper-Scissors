@@ -140,20 +140,20 @@ class RockPaperScissors extends Component {
             <GameParticipantText>You</GameParticipantText>
             <GameParticipantChoiceImage
               src={userChoiceObject.imageUrl}
-              alt='your choice'
+              alt="your choice"
             />
           </GameUserOptionContainer>
           <GameUserOptionContainer>
             <GameParticipantText>Other</GameParticipantText>
             <GameParticipantChoiceImage
               src={gameChoiceObject.imageUrl}
-              alt='opponent choice'
+              alt="opponent choice"
             />
           </GameUserOptionContainer>
         </SelectedOptionsContainer>
         <ResultText>YOU WON</ResultText>
         <PlayAgainButton
-          data-testid='playAgainButton'
+          data-testid="playAgainButton"
           onClick={this.onClickGoToGameView}
         >
           PLAY AGAIN
@@ -181,20 +181,20 @@ class RockPaperScissors extends Component {
             <GameParticipantText>You</GameParticipantText>
             <GameParticipantChoiceImage
               src={userChoiceObject.imageUrl}
-              alt='your choice'
+              alt="your choice"
             />
           </GameUserOptionContainer>
           <GameUserOptionContainer>
             <GameParticipantText>Other</GameParticipantText>
             <GameParticipantChoiceImage
               src={gameChoiceObject.imageUrl}
-              alt='opponent choice'
+              alt="opponent choice"
             />
           </GameUserOptionContainer>
         </SelectedOptionsContainer>
         <ResultText>YOU LOSE</ResultText>
         <PlayAgainButton
-          data-testid='playAgainButton'
+          data-testid="playAgainButton"
           onClick={this.onClickGoToGameView}
         >
           PLAY AGAIN
@@ -222,20 +222,20 @@ class RockPaperScissors extends Component {
             <GameParticipantText>You</GameParticipantText>
             <GameParticipantChoiceImage
               src={userChoiceObject.imageUrl}
-              alt='your choice'
+              alt="your choice"
             />
           </GameUserOptionContainer>
           <GameUserOptionContainer>
             <GameParticipantText>Other</GameParticipantText>
             <GameParticipantChoiceImage
               src={gameChoiceObject.imageUrl}
-              alt='opponent choice'
+              alt="opponent choice"
             />
           </GameUserOptionContainer>
         </SelectedOptionsContainer>
         <ResultText>IT IS DRAW</ResultText>
         <PlayAgainButton
-          data-testid='playAgainButton'
+          data-testid="playAgainButton"
           onClick={this.onClickGoToGameView}
         >
           PLAY AGAIN
@@ -285,7 +285,7 @@ class RockPaperScissors extends Component {
           <Popup
             modal
             trigger={
-              <TriggerButton type='playAgainButton'>Rules</TriggerButton>
+              <TriggerButton type="playAgainButton">Rules</TriggerButton>
             }
             closeOnEscape
             window
@@ -293,10 +293,10 @@ class RockPaperScissors extends Component {
             {close => (
               <PopupBody>
                 <PopupImage
-                  src='https://assets.ccbp.in/frontend/react-js/rock-paper-scissor/rules-image.png'
-                  alt='rules'
+                  src="https://assets.ccbp.in/frontend/react-js/rock-paper-scissor/rules-image.png"
+                  alt="rules"
                 />
-                <CloseButton type='button' onClick={() => close()}>
+                <CloseButton type="button" onClick={() => close()}>
                   <RiCloseLine />
                 </CloseButton>
               </PopupBody>
